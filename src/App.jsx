@@ -898,7 +898,7 @@ function SonucEkrani({ sonuc, cocukAdi, yasGrubu, sure, onYeniden }) {
 
   const oneriler = {
     "ÖRÜNTÜ":        "Görsel bulmacalar ve yapbozlarla örüntü tanıma becerisini güçlendirin.",
-    "MATRİS":        "Mantık oyunları ve strateji kutudan oyunları öneririz.",
+    "MATRİS":        "Mantık oyunları ve strateji kutu oyunları öneririz.",
     "SVG-MATRİS":    "Görsel matris ve strateji oyunları analitik düşünceyi destekler.",
     "SINIFLANDIRMA": "Doğa gözlemleri ve gruplandırma etkinlikleri faydalı olacaktır.",
     "DİZİ":          "Sayı oyunları ve matematik tahta oyunları teşvik edilebilir.",
